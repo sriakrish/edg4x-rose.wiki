@@ -2,7 +2,7 @@
 ***
 * **SIGHT**
 * **ROSE**
- * gcc 4.2 or gcc 4.4 (required by ROSE)
+ * gcc 4.2 or gcc 4.4 (required by ROSE edg4x)
  * boost 1.47 or less
  * dot
  * latex
@@ -19,7 +19,6 @@
 
 ***
 
-**Installing FUSE**
+**Building FUSE**
 * Configure rose with the following options
-
-./configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight
+`./configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight`
