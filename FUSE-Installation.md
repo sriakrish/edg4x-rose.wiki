@@ -27,3 +27,4 @@
 * <code> make builddir/src </code> builds ROSE src
 * <code> make builddir/projects/fuse </code> builds FUSE
 * <code> make builddir/projects/fuse/src check-fuse </code> to check the installation
+* For detailed instructions on installing ROSE please refer to the [manual](http://rosecompiler.org/ROSE_UserManual/ROSE-UserManual.pdf)
