@@ -1,4 +1,4 @@
-## Software Requirements
+### Software Requirements
 ***
 * **SIGHT**
 * **ROSE**
@@ -10,7 +10,7 @@
 
 ***
 
-## Installing SIGHT
+### Installing SIGHT
 * SIGHT is a debug logging software used within FUSE
 * Clone from the following url 
 `git clone https://github.com/bronevet/sight.git sight`
