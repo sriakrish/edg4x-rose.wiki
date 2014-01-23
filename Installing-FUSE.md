@@ -16,4 +16,7 @@
 * `make`
 * The libraries `libsight_layout.a libsight_structure.a` will be created
 ***
+
 **Installing FUSE**
+* Configure rose with the following configure line
+`./configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight`
