@@ -23,8 +23,7 @@
 * Create a new builddir
 * <code> cd builddir </code>
 * Configure rose with the following options
-<pre><code>./configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight </pre></code>
-* <code> make src </code>
+<pre><code>configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight </pre></code>
 * <code> make builddir/src </code>
 * <code> make builddir/projects/fuse </code>
 * <code> make builddir/projects/fuse fuse-check </code>
