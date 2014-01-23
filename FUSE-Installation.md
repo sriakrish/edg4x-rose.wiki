@@ -26,4 +26,4 @@
 <pre><code>/path/to/configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight </pre></code>
 * <code> make builddir/src </code>
 * <code> make builddir/projects/fuse </code>
-* <code> make builddir/projects/fuse fuse-check </code>
+* <code> make builddir/projects/fuse/src check-fuse </code> to check the installation
