@@ -1,11 +1,12 @@
-**Software Requirements**
+## Software Requirements
 ***
-* SIGHT
-* gcc 4.2 or gcc 4.4 (required by ROSE)
-* boost 1.47 or less
-* dot
-* latex
-* autotools
+* **SIGHT**
+* **ROSE**
+ * gcc 4.2 or gcc 4.4 (required by ROSE)
+ * boost 1.47 or less
+ * dot
+ * latex
+ * autotools
 
 ***
 
@@ -13,10 +14,12 @@
 * SIGHT is a debug logging software used within FUSE
 * Clone from the following url 
 `git clone https://github.com/bronevet/sight.git sight`
-* `make`
+* Run `make` inside sight folder
 * The libraries `libsight_layout.a libsight_structure.a` will be created
+
 ***
 
 **Installing FUSE**
-* Configure rose with the following configure line
-`./configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight`
+* Configure rose with the following options
+
+./configure --with-boost=/path/to/boost/install --with-CXX_DEBUG=-ggdb3 --with-CXX_WARNINGS=-Wall --with-java=no --with-fortran=no --with-sight=/path/to/sight
