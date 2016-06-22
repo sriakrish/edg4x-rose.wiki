@@ -29,10 +29,26 @@ int MPI_Reduce(const void *sendbuf, void *recvbuf, int count, MPI_Datatype datat
   * recvbuf;
 }
 ```
-## Add the operation in mpi_utils.h/mpi_utils.C
+### Add the operation in mpi_utils.h/mpi_utils.C
 Register the new operation in the MPICommOp class.
 Create a type for it.
 Add the necessary operations in ```class MPICommOp```
 ```
 if(name.compare("MPI_Reduce") == 0) optype = MPICommOp::REDUCE;
+```
+
+### Add the support class for accessing call site information in mpi_utils.h/mpi_utils.C
+```C++
+  /***********************
+   * MPIReduceOpCallSite *
+   ***********************/
+  class MPIReduceOpCallSite {
+    const Function mpif_;
+    SgFunctionCallExp* sgn;
+  public:
+    MPIReduceOpCallSite(const Function& mpif_, SgFunctionCallExp* sgn);
+    SgNode* getReduceSBuffer();
+    SgNode* getReduceRBuffer();
+    SgNode* getReduceRootExpr();
+  };
 ```
