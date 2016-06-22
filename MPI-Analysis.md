@@ -3,6 +3,7 @@ As an illustration, I'm documenting steps required for supporting
     MPI_Reduce
 
 1. Create a test example
+
 ` #include "_mpi.h"`
 `//#include <stdio.h>`
 
@@ -20,4 +21,5 @@ As an illustration, I'm documenting steps required for supporting
   `MPI_Finalize();`
   `return 0;`
 `}`
+
 2. Add the operation in mpi_utils.h/mpi_utils.C
