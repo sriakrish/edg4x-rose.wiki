@@ -2,8 +2,8 @@
 As an illustration, I'm documenting steps required for supporting 
     MPI_Reduce
 
-1. Create a test example
-
+## Create a test example
+```C
 #include "_mpi.h"
 //#include <stdio.h>
 
@@ -21,5 +21,5 @@ int main(int argc, char* argv[]) {
   MPI_Finalize();
   return 0;
 }
-
-2. Add the operation in mpi_utils.h/mpi_utils.C
+```
+## Add the operation in mpi_utils.h/mpi_utils.C
