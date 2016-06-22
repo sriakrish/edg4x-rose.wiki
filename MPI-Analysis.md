@@ -37,7 +37,7 @@ Add the necessary operations in ```class MPICommOp```
 if(name.compare("MPI_Reduce") == 0) optype = MPICommOp::REDUCE;
 ```
 
-### Add the support class for accessing call site information in mpi_utils.h/mpi_utils.C
+### Add the supporting classes in mpi_utils.h/mpi_utils.C
 ```C++
   /***********************
    * MPIReduceOpCallSite *
@@ -52,3 +52,14 @@ if(name.compare("MPI_Reduce") == 0) optype = MPICommOp::REDUCE;
     SgNode* getReduceRootExpr();
   };
 ```
+### Side-effects annotation in mpi_annotate_ast.C
+```
+else if(name.compare("MPI_Reduce") == 0){
+  sgn->setAttribute("fuse:UnknowSideEffectsAttribute", new UnknownSideEffectsAttribute());
+  annotateExprValueUnknown(argsList[1]);
+}
+```
+### Transfer functions for analysis providing interpretations
+## MPIDotValueAnalysis
+1. At the exiting call site of MPI_Reduce (SgFunctionCallExp, index=2), add a transfer function that havocs the values of arguments modified by this MPI call
+2. Assign the dot value the memory location which will be propagated to other processes using the MPI call
