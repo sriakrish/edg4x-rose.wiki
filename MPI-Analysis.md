@@ -2,7 +2,7 @@
 As an illustration, I'm documenting steps required for supporting 
     MPI_Reduce
 
-## Create a test example
+### Create a test example
 ```C
 #include "_mpi.h"
 //#include <stdio.h>
@@ -22,4 +22,17 @@ int main(int argc, char* argv[]) {
   return 0;
 }
 ```
+### Edit "_mpi.h" and add the prototype for the MPI operation
+``` C
+int MPI_Reduce(const void *sendbuf, void *recvbuf, int count, MPI_Datatype datatype,
+               MPI_Op op, int root, MPI_Comm comm) {
+  * recvbuf;
+}
+```
 ## Add the operation in mpi_utils.h/mpi_utils.C
+Register the new operation in the MPICommOp class.
+Create a type for it.
+Add the necessary operations in ```class MPICommOp```
+```
+if(name.compare("MPI_Reduce") == 0) optype = MPICommOp::REDUCE;
+```
