@@ -60,6 +60,6 @@ else if(name.compare("MPI_Reduce") == 0){
 }
 ```
 ### Transfer functions for analysis providing interpretations
-## MPIDotValueAnalysis
+### MPIDotValueAnalysis
 1. At the exiting call site of MPI_Reduce (SgFunctionCallExp, index=2), add a transfer function that havocs the values of arguments modified by this MPI call
 2. Assign the dot value the memory location which will be propagated to other processes using the MPI call
